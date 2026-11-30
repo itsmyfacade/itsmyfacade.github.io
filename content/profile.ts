@@ -26,6 +26,6 @@ export const profile: Profile = {
   email: "oneidyconstanzagarcia@gmail.com",
   github: { label: "GitHub", href: "https://github.com/itsmyfacade" },
   linkedin: { label: "LinkedIn", href: "https://linkedin.com/in/oneidy" },
-  resumePath: "/resume/Oneidy_Constanza_Garcia_AI_Engineer.pdf",
+  resumePath: "/resume/Oneidy_Constanza_Garcia_AI_Engineer_Resume.pdf",
   availability: "Open to remote engineering opportunities.",
 };

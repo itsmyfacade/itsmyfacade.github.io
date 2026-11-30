@@ -69,7 +69,7 @@ Project case studies use authentic screenshots with descriptive captions. Images
 
 ## Resume and contact
 
-- [Download resume PDF](https://itsmyfacade.github.io/resume/Oneidy_Constanza_Garcia_AI_Engineer.pdf)
+- [Download resume PDF](https://itsmyfacade.github.io/resume/Oneidy_Constanza_Garcia_AI_Engineer_Resume.pdf)
 - [LinkedIn](https://linkedin.com/in/oneidy)
 - [Email](mailto:oneidyconstanzagarcia@gmail.com)
 
